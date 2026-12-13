@@ -18,7 +18,11 @@ def main():
 # Assign file.readlines() to @var listObj 
 # return listObj
 
-#enter syntax here
+    with open("names.txt", "r") as file:
+        lines = file.readlines()
+
+    for line in lines:
+        print(line, end="")
 
 
 

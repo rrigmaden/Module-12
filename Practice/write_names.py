@@ -18,7 +18,12 @@ def main():
 # lastName and write the following to the file object: 
 # f"first name is {firstName} and last name is {lastName}!\n"
 
-#enter syntax here
+with open("names.txt", "w") as file:
+    file.write("first name is John and last name is Riley!\n")
+    file.write("second line\n")
+    file.write("third line\n")
+    file.write("fourth line\n")
+    file.write("fifth line\n")
 
 
 
